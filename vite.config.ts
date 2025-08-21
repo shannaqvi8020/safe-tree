@@ -5,6 +5,7 @@ import { defineConfig } from "vite"
 import { componentTagger } from "lovable-tagger"
 
 export default defineConfig(({ mode }) => ({
+  base: '/safe-tree/',
   server: {
     host: "::",
     port: 8080,
